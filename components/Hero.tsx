@@ -10,10 +10,10 @@ export default function Hero() {
         <div className="relative z-10 lg:col-span-7 lg:pr-6">
           <p className="eyebrow" data-reveal>Joalheria · Centro de Timbó, SC</p>
           <h1 className="font-display mt-6 text-[clamp(2.5rem,5.6vw,5.2rem)] font-normal leading-[0.98] tracking-[-0.01em]" data-reveal style={{ "--d": "120ms" } as React.CSSProperties}>
-            Joias que guardam o <em className="metal metal-anim pr-2">brilho</em> dos seus melhores momentos.
+            Escolha sua <em className="metal metal-anim pr-2">joia</em> na Rua Blumenau ou pelo WhatsApp.
           </h1>
           <p className="mt-8 max-w-xl text-lg text-muted" data-reveal style={{ "--d": "260ms" } as React.CSSProperties}>
-            Atendimento próximo, conversa direta e a joia certa para cada história. Venha conhecer a loja no Centro de Timbó ou fale com a gente.
+            A Nobilite atende na loja do Centro de Timbó e pelas redes sociais. Mande uma mensagem ou venha ver as peças.
           </p>
           <div className="mt-10 flex flex-wrap gap-3" data-reveal style={{ "--d": "380ms" } as React.CSSProperties}>
             <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn btn-gold">

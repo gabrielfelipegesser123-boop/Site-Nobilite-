@@ -13,9 +13,9 @@ export default function Instagram() {
           <div>
             <p className="eyebrow" data-reveal>Instagram</p>
             <h2 className="font-display mt-5 text-[clamp(2.2rem,5vw,4.2rem)] leading-[1.02]" data-reveal>
-              Novidades <em className="metal">em primeira mão</em>.
+              Siga a Nobilite <em className="metal">no Instagram</em>.
             </h2>
-            <p className="mt-5 max-w-lg text-muted" data-reveal>Acompanhe as peças, os bastidores e os reels da Nobilite no perfil {site.social.instagramHandle}.</p>
+            <p className="mt-5 max-w-lg text-muted" data-reveal>Veja as peças e os reels no perfil {site.social.instagramHandle}.</p>
           </div>
           <div className="flex flex-wrap gap-3" data-reveal>
             <a href={site.social.instagram} target="_blank" rel="noopener noreferrer" className="btn btn-gold"><IconInstagram className="h-5 w-5" /> Seguir no Instagram</a>

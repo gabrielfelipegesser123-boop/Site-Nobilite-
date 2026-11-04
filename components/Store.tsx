@@ -10,7 +10,7 @@ export default function Store() {
       <div className="mx-auto max-w-7xl">
         <p className="eyebrow" data-reveal>A loja</p>
         <h2 className="font-display mt-5 max-w-3xl text-[clamp(2.2rem,5vw,4.2rem)] leading-[1.02]" data-reveal>
-          No coração de Timbó, <em className="metal">de portas abertas</em> para você.
+          Visite a loja no <em className="metal">Centro de Timbó</em>.
         </h2>
 
         <div className="mt-16 grid gap-6 lg:grid-cols-12">

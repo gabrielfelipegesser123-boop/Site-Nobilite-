@@ -10,7 +10,7 @@ export default function Contact() {
         <h2 className="font-display mt-5 text-[clamp(2.6rem,7vw,6rem)] leading-[0.98]" data-reveal>
           Conte o que você <em className="metal metal-anim">procura</em>.
         </h2>
-        <p className="mt-8 max-w-xl text-lg text-muted" data-reveal>Mande uma mensagem e a equipe responde com as opções, tira dúvidas e combina a retirada na loja.</p>
+        <p className="mt-8 max-w-xl text-lg text-muted" data-reveal>Mande uma mensagem com a peça que procura e a equipe responde.</p>
         <div className="mt-10 flex flex-wrap gap-3" data-reveal>
           <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn btn-gold"><IconWhatsApp className="h-5 w-5" /> Chamar no WhatsApp</a>
           {!site.whatsapp.confirmed && (

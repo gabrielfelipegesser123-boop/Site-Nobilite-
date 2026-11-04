@@ -12,11 +12,11 @@ export default function Pieces() {
           <div className="md:col-span-7">
             <p className="eyebrow" data-reveal>As peças</p>
             <h2 className="font-display mt-5 text-[clamp(2.2rem,5vw,4.2rem)] leading-[1.02]" data-reveal>
-              Para cada ocasião,<br /><em className="metal">uma joia</em>.
+              Veja as peças <em className="metal">por categoria</em>.
             </h2>
           </div>
           <p className="text-muted md:col-span-4 md:col-start-9" data-reveal>
-            Escolha uma categoria e pergunte direto pelo WhatsApp: a equipe mostra o que há disponível.{" "}
+            Toque em uma categoria e pergunte pelo WhatsApp o que a loja tem disponível.{" "}
             <Pending>categorias ilustrativas, a confirmar com a Nobilite</Pending>
           </p>
         </div>
@@ -47,7 +47,7 @@ export default function Pieces() {
                 <div className="mt-5 flex items-start justify-between gap-4">
                   <div>
                     <h3 className="font-display text-2xl">{c.name}</h3>
-                    <p className="mt-1 text-sm text-muted">{c.line}</p>
+                    <p className="mt-1 text-sm text-muted">Perguntar pelo WhatsApp</p>
                   </div>
                   <IconArrow className="mt-2 h-5 w-5 shrink-0 text-gold transition-transform duration-300 group-hover:translate-x-1.5" />
                 </div>

@@ -3,9 +3,9 @@ import JewelArt from "./JewelArt";
 import Pending from "./Pending";
 
 const pillars = [
-  { t: "Na loja, em Timbó", d: "Atendimento presencial no Centro: ver, provar e escolher com calma." },
-  { t: "Pelas redes e contato direto", d: "Instagram, WhatsApp e telefone para tirar dúvidas e combinar sem pressa." },
-  { t: "Do seu jeito", d: "Conversa sobre o que você procura, para o presente ou para você." },
+  { t: "Na loja", d: "Rua Blumenau, 54, no Centro de Timbó. Você vê as peças pessoalmente." },
+  { t: "Pelas redes", d: "Instagram, WhatsApp e telefone (47) 3382-9961." },
+  { t: "Sem checkout", d: "O pedido é feito conversando com a equipe, na loja ou pelo WhatsApp." },
 ];
 
 export default function About() {
@@ -30,7 +30,7 @@ export default function About() {
         <div className="lg:col-span-7 lg:pt-10">
           <p className="eyebrow" data-reveal>A Nobilite</p>
           <h2 className="font-display mt-5 text-[clamp(2rem,4.4vw,3.8rem)] leading-[1.05]" data-reveal>
-            Uma joia é sempre <em>a lembrança de alguém</em>.
+            Sobre a <em>Nobilite</em>.
           </h2>
           <p className="mt-8 max-w-2xl text-lg text-[#3b3f4b]" data-reveal>
             <Pending>História da Nobilite: quem começou, desde quando, o que a loja valoriza. Texto a ser fornecido pelo cliente.</Pending>
